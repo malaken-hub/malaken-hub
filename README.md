@@ -92,8 +92,8 @@ Currently working on new projects in networking, security and machine learning. 
 
 | Certification | Issuer | Issued |
 |---|---|---|
-| Introduction to Cybersecurity | ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white) | – |
-| Getting Started with Cybersecurity | ![IBM](https://img.shields.io/badge/IBM_SkillsBuild-0F62FE?style=flat-square&logo=ibm&logoColor=white) | – |
+| Introduction to Cybersecurity | ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white) | Jul 2026 |
+| Getting Started with Cybersecurity | ![IBM](https://img.shields.io/badge/IBM_SkillsBuild-0F62FE?style=flat-square&logo=ibm&logoColor=white) | Jul 2026 |
 | Using Python to Access Web Data | ![University of Michigan](https://img.shields.io/badge/University_of_Michigan-00274C?style=flat-square) | Jun 2026 |
 | Software Engineering: Software Design and Project Management | ![HKUST](https://img.shields.io/badge/HKUST-003366?style=flat-square) | May 2026 |
 | JavaScript, jQuery, and JSON | ![University of Michigan](https://img.shields.io/badge/University_of_Michigan-00274C?style=flat-square) | Dec 2025 |
