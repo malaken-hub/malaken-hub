@@ -1,5 +1,5 @@
 <!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12&height=200&section=header&text=Hi,%20I'm%20Malaken&fontSize=52&fontAlignY=38&desc=Networks%20Engineering%20Student%20%7C%20Security%20%26%20Systems%20Enthusiast&descSize=18&descAlignY=60" alt="banner" width="100%"/>
+<img src="banner.svg" alt="Malak Enasraoui, Networks Engineering Student" width="100%"/>type=waving&color=gradient&customColorList=0,2,12&height=200&section=header&text=Hi,%20I'm%20Malaken&fontSize=52&fontAlignY=38&desc=Networks%20Engineering%20Student%20%7C%20Security%20%26%20Systems%20Enthusiast&descSize=18&descAlignY=60" alt="banner" width="100%"/>
 
 <div align="center">
 
